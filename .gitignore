@@ -1,0 +1,11 @@
+# generated intermediates
+design/world/out/
+__pycache__/
+*.pyc
+# Godot
+game/.godot/
+game/export/
+*.apk
+*.aab
+*.keystore
+.DS_Store
