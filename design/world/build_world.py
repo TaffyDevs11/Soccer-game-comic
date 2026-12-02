@@ -426,7 +426,8 @@ game = dict(
                            hair=HAIR_HEX.get(p["hair"], "#141110"), h=p["height"],
                            f=p["foot"][0]) for p in players},
     comps=[dict(id=c["id"], name=c["name"], kind=c["kind"], scope=c["scope"], teams=c["teams"],
-                colors=c["colors"], tier=c.get("tier", 0)) for c in CP.COMPS],
+                colors=c["colors"], tier=c.get("tier", 0), format=c["format"], body=c["body"],
+                trophy=c["trophy"], ball=c["ball"][0]) for c in CP.COMPS],
 )
 gpath = os.path.join(ROOT, "game", "data")
 os.makedirs(gpath, exist_ok=True)
